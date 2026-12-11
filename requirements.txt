@@ -1,0 +1,2 @@
+# PySpark runs locally from pip; no cluster needed.
+pyspark>=3.5
